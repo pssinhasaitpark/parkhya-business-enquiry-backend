@@ -20,7 +20,8 @@ app.use(
 );
 const allowedOrigins = [
   "http://localhost:3000",
-  "http://192.168.51.28:3000"
+  "http://192.168.51.28:3000",
+  "https://parkhya-business-enquiry-app.vercel.app",
 ];
 
 app.use(
