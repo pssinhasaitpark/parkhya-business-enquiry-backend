@@ -8,7 +8,8 @@ import { escapeHtml } from "../utils/helpers.js";
  */
 
 const LOGO_URL =
-  "https://d3v0px0pttie1i.cloudfront.net/uploads/user/logo/10091547/4eb158ac.jpg";
+  //   "https://d3v0px0pttie1i.cloudfront.net/uploads/user/logo/10091547/4eb158ac.jpg";
+  "https://parkhya.com/public/web/images/logo.png";
 
 // Brand Colors (same as visitor email)
 const COLOR_PRIMARY = "#171717";
@@ -132,7 +133,7 @@ export const adminEmailHtml = (e) => {
               <img src="${LOGO_URL}" alt="Parkhya Solutions" width="150"
                 style="display:block;width:150px;max-width:100%;height:auto;border:0;margin:0 auto;"/>
             </a>
-            <div style="margin-top:16px;font-size:11px;letter-spacing:1.5px;color:${COLOR_MUTED};">NEW ENQUIRY RECEIVED</div>
+            <div style="margin-top:16px;font-size:11px;letter-spacing:1.5px;color:${COLOR_MUTED};">BUSINESS ENQUIRY RECEIVED</div>
             <div style="margin-top:8px;display:inline-block;padding:7px 18px;background:${COLOR_PRIMARY};border-radius:6px;font-size:15px;font-weight:bold;letter-spacing:1px;color:#ffffff;">${escapeHtml(e.visitorId)}</div>
           </td>
         </tr>
@@ -168,7 +169,7 @@ export const adminEmailHtml = (e) => {
         <!-- REQUIREMENTS (only if provided) -->
         ${requirementsSection}
 
-        <!-- EVENT INFO -->
+        <!-- EVENT INFO 
         <tr>
           <td class="mobile-padding" style="padding:26px 42px 0;">
             ${sectionTitle("Event & Submission")}
@@ -179,7 +180,7 @@ export const adminEmailHtml = (e) => {
             </table>
           </td>
         </tr>
-
+        -->
         <!-- REPLY BUTTON -->
         <tr>
           <td class="mobile-padding" style="padding:28px 42px 32px;">
