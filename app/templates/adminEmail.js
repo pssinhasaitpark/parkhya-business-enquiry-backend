@@ -23,7 +23,7 @@ const COLOR_LINE = "#eeeeee";
 const FONT = "Arial, Helvetica, sans-serif";
 
 export const adminEmailSubject = (e) =>
-  `New Enquiry ${e.visitorId} | ${String(e.fullName).replace(/[\r\n]+/g, " ")}`;
+  `New Enquiry | ${String(e.fullName).replace(/[\r\n]+/g, " ")}`;
 
 const formatDate = (d) =>
   d
@@ -82,7 +82,7 @@ export const adminEmailHtml = (e) => {
   const requirementsSection = e.requirements
     ? `
         <tr>
-          <td class="mobile-padding" style="padding:18px 42px 0;">
+          <td class="mobile-padding" style="padding:18px 42px 32px;">
             ${sectionTitle("Requirements")}
             <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-top:14px;">
               <tr><td style="padding:16px 18px;background:#fafafa;border:1px solid ${COLOR_LINE};border-left:4px solid ${COLOR_ACCENT};border-radius:6px;font-family:${FONT};font-size:14px;line-height:23px;color:${COLOR_TEXT};">${escapeHtml(e.requirements).replace(/\r?\n/g, "<br/>")}</td></tr>
@@ -203,7 +203,7 @@ export const adminEmailHtml = (e) => {
           </td>
         </tr>
         -->
-        <!-- REPLY BUTTON -->
+        <!-- REPLY BUTTON 
         <tr>
           <td class="mobile-padding" style="padding:28px 42px 32px;">
             <table role="presentation" cellpadding="0" cellspacing="0">
@@ -214,7 +214,7 @@ export const adminEmailHtml = (e) => {
             </table>
           </td>
         </tr>
-
+-->
         <!-- FOOTER -->
         <tr>
           <td align="center" bgcolor="${COLOR_PRIMARY}" style="padding:20px;background:${COLOR_PRIMARY};font-family:${FONT};">
