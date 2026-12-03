@@ -127,18 +127,38 @@ export const adminEmailHtml = (e) => {
         style="width:100%;max-width:600px;background:#ffffff;border-radius:12px;overflow:hidden;">
 
         <!-- HEADER -->
-        <tr>
-          <td align="center" style="padding:25px 20px 20px;background:#ffffff;border-top:5px solid ${COLOR_ACCENT};border-bottom:1px solid ${COLOR_LINE};font-family:${FONT};">
-            <a href="https://www.parkhya.com" style="text-decoration:none;">
-              <img src="${LOGO_URL}" alt="Parkhya Solutions" width="150"
-                style="display:block;width:150px;max-width:100%;height:auto;border:0;margin:0 auto;"/>
-            </a>
-            <div style="margin-top:16px;font-size:11px;letter-spacing:1.5px;color:${COLOR_MUTED};">BUSINESS ENQUIRY RECEIVED</div>
-            <div style="margin-top:8px;display:inline-block;padding:7px 18px;background:${COLOR_PRIMARY};border-radius:6px;font-size:15px;font-weight:bold;letter-spacing:1px;color:#ffffff;">${escapeHtml(e.visitorId)}</div>
-          </td>
-        </tr>
+    
+<tr>
+  <td style="padding:25px 30px;background:#ffffff;border-top:5px solid ${COLOR_ACCENT};border-bottom:1px solid ${COLOR_LINE};font-family:${FONT};">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+      <tr>
+        <!-- Logo Left -->
+        <td align="left" valign="middle" width="50%">
+          <a href="https://www.parkhya.com" style="text-decoration:none;">
+            <img
+              src="${LOGO_URL}"
+              alt="Parkhya Solutions"
+              width="150"
+              style="display:block;width:150px;max-width:100%;height:auto;border:0;"
+            />
+          </a>
+        </td>
 
-        <!-- SUMMARY -->
+        <!-- Business Enquiry Right -->
+        <td align="right" valign="middle" width="50%">
+          <div style="font-size:11px;letter-spacing:1.5px;color:${COLOR_MUTED};">
+            BUSINESS ENQUIRY RECEIVED
+          </div>
+
+          <div style="margin-top:8px;display:inline-block;padding:7px 18px;background:${COLOR_PRIMARY};border-radius:6px;font-size:15px;font-weight:bold;letter-spacing:1px;color:#eeeeee;">
+           ${escapeHtml(e.visitorId)}
+          </div>
+        </td>
+      </tr>
+    </table>
+  </td>
+</tr>
+        <!-- SUMMARY 
         <tr>
           <td class="mobile-padding" style="padding:30px 42px;background:${COLOR_SOFT};font-family:${FONT};">
             <h1 style="margin:0 0 6px;font-size:24px;line-height:32px;color:${COLOR_PRIMARY};">${escapeHtml(e.fullName)}</h1>
@@ -146,7 +166,7 @@ export const adminEmailHtml = (e) => {
             <p style="margin:6px 0 0;font-size:13px;color:${COLOR_MUTED};">Submitted on ${formatDate(e.submittedAt)} (IST)</p>
           </td>
         </tr>
-
+-->
         <!-- CONTACT DETAILS -->
         <tr>
           <td class="mobile-padding" style="padding:28px 42px 6px;">
@@ -159,6 +179,8 @@ export const adminEmailHtml = (e) => {
               ${optRow("Mobile", e.mobile, phoneLink)}
               ${optRow("WhatsApp", e.whatsapp, phoneLink)}
               ${optRow("Country", e.country)}
+              ${optRow("Submitted On", formatDate(e.submittedAt))}
+
             </table>
           </td>
         </tr>
