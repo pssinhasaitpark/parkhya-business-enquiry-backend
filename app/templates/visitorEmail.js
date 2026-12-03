@@ -679,7 +679,6 @@
 // Your End-to-End Technology & Digital Transformation Partner`;
 // };
 
-
 import { escapeHtml } from "../utils/helpers.js";
 
 export const VISITOR_EMAIL_SUBJECT =
@@ -801,7 +800,6 @@ export const visitorEmailHtml = (enquiry) => {
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <meta name="x-apple-disable-message-reformatting"/>
-  <title>${VISITOR_EMAIL_SUBJECT}</title>
 
   <style>
     @media only screen and (max-width:620px) {
@@ -855,11 +853,6 @@ export const visitorEmailHtml = (enquiry) => {
                 style="margin:0 0 10px;font-family:${FONT};font-size:24px;line-height:32px;color:${COLOR_PRIMARY};">
                 Thank You,${name}!
               </h1>
-
-              <p style="margin:0 0 10px;font-family:${FONT};font-size:14px;line-height:22px;color:${COLOR_TEXT};">
-                Thank you for connecting with Parkhya Solutions.
-              </p>
-
               <p style="margin:0;font-family:${FONT};font-size:13px;line-height:22px;color:${COLOR_MUTED};">
                 We have successfully received your details and business
                 requirements. Our team will review your enquiry and
@@ -902,7 +895,7 @@ export const visitorEmailHtml = (enquiry) => {
             </td>
           </tr>
 
-          <!-- EXPERIENCE SECTION -->
+          <!-- EXPERIENCE SECTION 
           <tr>
             <td class="mobile-padding"
               style="padding:24px 42px 6px;font-family:${FONT};">
@@ -933,7 +926,7 @@ export const visitorEmailHtml = (enquiry) => {
 
             </td>
           </tr>
-
+-->
           <!-- CONTACT SECTION -->
           <tr>
             <td class="mobile-padding"
@@ -967,13 +960,6 @@ export const visitorEmailHtml = (enquiry) => {
                 </tr>
 
               </table>
-
-              <p style="margin:12px 0 0;font-family:${FONT};font-size:12px;color:${COLOR_MUTED};">
-                Or book directly:
-                <a href="${CALENDLY_URL}" style="color:${COLOR_ACCENT};">
-                  ${CALENDLY_URL}
-                </a>
-              </p>
 
             </td>
           </tr>
@@ -1035,8 +1021,6 @@ export const visitorEmailText = (enquiry) => {
   const { email, phone } = contact();
 
   return `Dear ${enquiry?.fullName || "there"},
-
-Thank you for connecting with Parkhya Solutions.
 
 We have successfully received your details and business requirements.
 Our team will review your enquiry and get in touch with you to explore how we can assist.

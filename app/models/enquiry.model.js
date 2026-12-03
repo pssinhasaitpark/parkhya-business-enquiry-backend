@@ -44,7 +44,7 @@ const enquirySchema = new mongoose.Schema(
     eventDate: { type: Date },
 
     submittedAt: { type: Date, default: Date.now, index: true },
-    
+
     clientSubmittedAt: { type: Date },
 
     source: {
@@ -57,6 +57,8 @@ const enquirySchema = new mongoose.Schema(
       visitor: { type: String, enum: EMAIL_STATUS, default: "pending" },
       admin: { type: String, enum: EMAIL_STATUS, default: "pending" },
     },
+
+    emailError: { type: String, maxlength: 500 },
 
     ipAddress: { type: String },
     userAgent: { type: String, maxlength: 300 },
