@@ -838,7 +838,7 @@ export const visitorEmailHtml = (enquiry) => {
 
               <a href="${WEBSITE_URL}" style="text-decoration:none;">
                 <img src="${LOGO_URL}" alt="Parkhya Solutions" width="150"
-                  style="display:block;width:150px;max-width:100%;height:auto;border:0;margin:0 auto;"/>
+                  style="display:block;width:300px;max-width:100%;height:auto;border:0;margin:0 auto;"/>
               </a>
 
             </td>
@@ -854,9 +854,7 @@ export const visitorEmailHtml = (enquiry) => {
                 Thank You,${name}!
               </h1>
               <p style="margin:0;font-family:${FONT};font-size:13px;line-height:22px;color:${COLOR_MUTED};">
-                We have successfully received your details and business
-                requirements. Our team will review your enquiry and
-                get in touch with you to explore how we can assist.
+               We have successfully received your details. Our team will review your enquiry and get in touch with you to explore how we can assist.
               </p>
 
             </td>
