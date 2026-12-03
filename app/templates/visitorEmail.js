@@ -851,7 +851,7 @@ export const visitorEmailHtml = (enquiry) => {
 
               <h1 class="main-heading"
                 style="margin:0 0 10px;font-family:${FONT};font-size:24px;line-height:32px;color:${COLOR_PRIMARY};">
-                Thank You,${name}!
+                Thank You, ${name}!
               </h1>
               <p style="margin:0;font-family:${FONT};font-size:13px;line-height:22px;color:${COLOR_MUTED};">
                We have successfully received your details. Our team will review your enquiry and get in touch with you to explore how we can assist.
