@@ -146,10 +146,6 @@ export const adminEmailHtml = (e) => {
 
         <!-- Business Enquiry Right -->
         <td align="right" valign="middle" width="50%">
-          <div style="font-size:11px;letter-spacing:1.5px;color:${COLOR_MUTED};">
-            BUSINESS ENQUIRY RECEIVED
-          </div>
-
           <div style="margin-top:8px;display:inline-block;padding:7px 18px;background:${COLOR_PRIMARY};border-radius:6px;font-size:15px;font-weight:bold;letter-spacing:1px;color:#eeeeee;">
            ${escapeHtml(e.visitorId)}
           </div>
